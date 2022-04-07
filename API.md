@@ -1,1 +1,1 @@
-# API
+## template string function 'qs'
