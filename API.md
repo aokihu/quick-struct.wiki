@@ -1,1 +1,3 @@
-## template string function 'qs'
+## QStruct
+
+### QStruct::constructor()
